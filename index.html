@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="PAP-Launcher 개인정보처리방침">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>PAP-Launcher 개인정보처리방침</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f6f7fb;
+      --surface: #ffffff;
+      --text: #20242c;
+      --muted: #626a78;
+      --line: #dde1e8;
+      --accent: #6750e5;
+      --note: #f0edff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #111318;
+        --surface: #1a1d24;
+        --text: #edf0f7;
+        --muted: #afb6c4;
+        --line: #353a45;
+        --accent: #b9abff;
+        --note: #292342;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 48px auto;
+      padding: clamp(24px, 5vw, 48px);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--surface);
+      box-shadow: 0 14px 40px rgb(0 0 0 / 8%);
+    }
+
+    h1,
+    h2 {
+      line-height: 1.3;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.8rem, 5vw, 2.4rem);
+      letter-spacing: -0.035em;
+    }
+
+    h2 {
+      margin: 38px 0 12px;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+
+    p,
+    ul {
+      margin: 10px 0;
+    }
+
+    .meta {
+      color: var(--muted);
+    }
+
+    .summary {
+      margin: 28px 0;
+      padding: 18px 20px;
+      border-radius: 12px;
+      background: var(--note);
+    }
+
+    .processing {
+      display: grid;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .processing article {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    .processing h3 {
+      margin: 0 0 8px;
+      font-size: 1.05rem;
+    }
+
+    dl {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      gap: 5px 12px;
+      margin: 0;
+    }
+
+    dt {
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    dd {
+      margin: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 560px) {
+      main {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+
+      dl {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      dd + dt {
+        margin-top: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>PAP-Launcher 개인정보처리방침</h1>
+      <p class="meta">시행일: 2026년 8월 28일</p>
+    </header>
+
+    <p class="summary">
+      ㈜쿡앱스 PAP-Launcher 운영팀(이하 “운영팀”)은 사용자가 미리보기를 실행할 때 필요한 최소한의 정보만 처리합니다.
+      회원가입, 광고, 이용자 분석 기능은 사용하지 않습니다.
+    </p>
+
+    <h2>1. 처리하는 정보</h2>
+    <div class="processing">
+      <article>
+        <h3>웹 URL 미리보기</h3>
+        <dl>
+          <dt>항목</dt>
+          <dd>사용자가 실행한 현재 탭의 전체 http/https URL, 접속 IP 주소, 브라우저 정보(User-Agent), 요청 시각</dd>
+          <dt>목적</dt>
+          <dd>해당 URL의 HTML을 Playable Ad Player에서 불러와 미리보기하고, 서비스를 보호·점검하기 위함</dd>
+          <dt>방법</dt>
+          <dd>사용자가 확장 프로그램 버튼을 누를 때 HTTPS로 전송</dd>
+          <dt>기간</dt>
+          <dd>가져온 HTML과 URL은 운영팀의 R2/KV 저장소에 저장하지 않습니다. Cloudflare 요청 로그에는 전체 URL과 접속 정보가 포함될 수 있으며 최대 7일 후 삭제됩니다.</dd>
+        </dl>
+      </article>
+
+      <article>
+        <h3>로컬 HTML 미리보기</h3>
+        <dl>
+          <dt>항목</dt>
+          <dd>로컬 파일 URL·파일명·HTML 본문, 미리보기 탭 식별자, 일회성 토큰</dd>
+          <dt>목적</dt>
+          <dd>선택한 로컬 HTML을 Playable Ad Player 화면에서 미리보기하기 위함</dd>
+          <dt>방법</dt>
+          <dd>Chrome 브라우저 내부에서만 처리하며 HTML 본문을 외부 서버로 전송하지 않음</dd>
+          <dt>기간</dt>
+          <dd>파일 URL·파일명·탭 식별자는 사용 또는 만료 시 삭제되며 최대 60초 보관됩니다. HTML 본문은 현재 미리보기에 필요한 동안 브라우저 메모리에서만 처리됩니다.</dd>
+        </dl>
+      </article>
+    </div>
+    <p>위 정보는 사용자가 요청한 서비스를 제공하기 위해 필요한 범위에서 처리합니다(개인정보 보호법 제15조 제1항 제4호).</p>
+
+    <h2>2. 제3자 제공, 처리위탁 및 국외 처리</h2>
+    <p>운영팀은 사용자 정보를 판매하지 않으며, 법령에 따른 경우를 제외하고 제3자에게 제공하지 않습니다.</p>
+    <ul>
+      <li><strong><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare, Inc.</a> (미국, legal@cloudflare.com):</strong> Player 호스팅, HTTPS 전송, 원격 HTML 가져오기와 보안 로그 처리를 맡습니다. 웹 URL, IP 주소, User-Agent, 요청 시각이 사용자가 웹 미리보기를 실행할 때 전송될 수 있으며 요청 로그는 최대 7일 보관됩니다. Cloudflare의 글로벌 네트워크 특성상 접속 지역에서 처리되거나 미국·EU에 메타데이터가 저장될 수 있습니다.</li>
+      <li><strong>GitHub, Inc. (미국, dpo@github.com):</strong> 이 방침 페이지를 GitHub Pages로 제공합니다. GitHub는 보안을 위해 방문자의 IP 주소를 기록하며, 서비스 제공과 법적 의무 이행에 필요한 기간 동안 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보 보호정책</a>에 따라 독립적으로 처리합니다.</li>
+    </ul>
+    <p>국외 처리는 서비스 제공에 필요한 위탁·보관을 근거로 이루어집니다(개인정보 보호법 제28조의8 제1항 제3호). 이를 원하지 않으면 웹 URL 미리보기 또는 이 페이지 접속을 중단할 수 있으며, 웹 URL 미리보기를 사용하지 않아도 로컬 HTML 미리보기는 사용할 수 있습니다.</p>
+
+    <h2>3. 파기와 안전조치</h2>
+    <p>보유기간이 끝난 전자 정보는 자동 삭제하거나 복구하기 어려운 방식으로 삭제합니다. 운영팀은 HTTPS 통신, 사용자가 누른 탭에만 적용되는 권한, 일회성 무작위 토큰과 세션 저장소를 사용합니다. 확장 프로그램 패키지는 원격으로 호스팅된 실행 코드를 불러오지 않습니다.</p>
+
+    <h2>4. 이용자의 권리와 문의</h2>
+    <p>이용자는 자신의 개인정보에 대한 열람, 정정·삭제, 처리정지 또는 동의 철회를 요청할 수 있습니다. PAP-Launcher는 계정을 만들지 않고 운영팀 저장소에 사용자 프로필을 보관하지 않으므로, 요청 대상 정보가 남아 있지 않을 수 있습니다.</p>
+    <ul>
+      <li>개인정보 보호 담당부서: ㈜쿡앱스 PAP-Launcher 운영팀</li>
+      <li>이메일: <a href="mailto:creative@cookapps.com">creative@cookapps.com</a></li>
+    </ul>
+
+    <h2>5. Chrome Web Store Limited Use 준수</h2>
+    <p>PAP-Launcher의 사용자 데이터 사용은 Chrome Web Store 사용자 데이터 정책의 Limited Use 요건을 준수합니다. 사용자 데이터는 미리보기 기능 제공과 보안 유지 외의 목적으로 사용·전송하지 않으며, 판매, 광고, 신용도 판단 또는 대출 목적으로 사용하지 않습니다.</p>
+
+    <h2>6. 방침 변경</h2>
+    <p>처리 내용이 바뀌면 시행일과 변경 내용을 이 페이지에 공개합니다.</p>
+
+    <footer>
+      <p>이 방침은 PAP-Launcher 확장 프로그램과 그 미리보기 연결 기능에 적용됩니다.</p>
+      <p><a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store Limited Use 정책</a></p>
+    </footer>
+  </main>
+</body>
+</html>
